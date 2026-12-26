@@ -3,7 +3,7 @@ module github.com/cloudfoundry/os-conf-release/src/os-conf-acceptance-tests
 go 1.26.12
 
 require (
-	github.com/onsi/ginkgo/v2 v2.40.0
+	github.com/onsi/ginkgo/v2 v2.40.3
 	github.com/onsi/gomega v1.47.2
 )
 
