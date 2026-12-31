@@ -10,6 +10,6 @@ jobs:
       - uses: actions/setup-go@v7
         with:
           go-version-file: src/os-conf-acceptance-tests/go.mod
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           working-directory: src/os-conf-acceptance-tests/
